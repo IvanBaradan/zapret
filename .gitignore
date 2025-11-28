@@ -1,0 +1,24 @@
+﻿# Android build files
+android/app/build/
+android/.gradle/
+android/local.properties
+android/.idea/
+*.iml
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
