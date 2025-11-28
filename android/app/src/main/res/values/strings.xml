@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zapret</string>
+    <string name="vpn_status_disconnected">Отключено</string>
+    <string name="vpn_status_connecting">Подключение...</string>
+    <string name="vpn_status_connected">Подключено</string>
+    <string name="button_start">Запустить</string>
+    <string name="button_stop">Остановить</string>
+    <string name="vpn_permission_title">Разрешение VPN</string>
+    <string name="vpn_permission_message">Для работы сервиса необходимо разрешение на создание VPN соединения.</string>
+    <string name="vpn_notification_title">Zapret активен</string>
+    <string name="vpn_notification_text">Обход DPI активен</string>
+</resources>
+
